@@ -1,4 +1,4 @@
-> **Tour** · five minutes · you end up with rCommander running, a copy done, and a copy undone.
+> **Tour** · five minutes · you end up with rCommander running, a copy done, a copy undone, and updates in hand.
 
 ## 1. Install it (one minute, mostly unzipping)
 
@@ -42,6 +42,12 @@ left. Close the browser if you like: the copy is a job in the agent and finishes
 
 Press **Ctrl+Z**. The copy is gone again. Ctrl+Z works for moves, renames, deletes to the recycle bin, unpacked
 archives and whole scripts, even when the files are on another computer.
+
+## 6. Stay current (zero minutes)
+
+When a new version is out, a chip appears in the top bar. Click it (or **Help ▸ Check for updates…**) to read what
+changed since yours, then **Update**, or don't: nothing installs until you click. If the new version does not come up,
+it rolls itself back. **Help ▸ What's new…** shows the notes again any time.
 
 ## Next
 

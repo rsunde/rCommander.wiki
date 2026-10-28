@@ -7,6 +7,7 @@
 | **Tray** | The icon by the clock on Windows. Starts and watches the agent, shows jobs that need you. |
 | **Traygent** | The tray plus the agent it looks after. Half tray, half agent, named by someone at 2 a.m. |
 | **Machine** | A computer with an agent. Also called a *peer* when it is not the one you are on. |
+| **Fleet** | All your machines with an agent and the same shared key. Organised, unlike a swarm. |
 | **LAN mode** | The setting that lets an agent be reached by your other machines. Off by default. |
 | **Shared key** | The one secret every machine of yours knows. Without it, machines do not talk. |
 | **Relay** | Your browser only talks to its own agent; that agent forwards requests to the others. |
