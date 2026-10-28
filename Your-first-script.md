@@ -16,7 +16,7 @@ everything under `rc.`. Type `rc.` and look around; the [rc reference](rc-refere
 ## 2. The smallest script that does something
 
 ```js
-rc.log('Hello from', rc.self.name, '— looking at', rc.source.dir)
+rc.log('Hello from', rc.self, '— looking at', rc.source.dir)
 ```
 
 **Ctrl+Enter** runs it. The task panel opens on a new job of kind *script*, and its console shows the line.
