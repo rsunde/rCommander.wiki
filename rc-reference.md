@@ -44,7 +44,7 @@ What `rc.marked()`, `rc.list()`, `rc.stat()` and the verbs return.
 | `rc.changed` | string[] | Started by a folder watch: the changed paths (at most 1 000), else empty |
 | `rc.changesLost` | boolean | Started by a folder watch: events were lost or more than 1 000 paths changed |
 | `rc.watch` | string \| null | Name of the folder watch that started the script |
-| `rc.self` | `{ machine, name }` | The agent running the script |
+| `rc.self` | string | The name of the machine running the script |
 | `rc.machines()` | `() → { id, name, os, online }[]` | The online roster |
 
 ## Reading
