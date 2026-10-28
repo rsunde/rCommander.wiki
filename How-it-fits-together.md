@@ -14,15 +14,15 @@ you, and opens the UI. Tray plus the agent it looks after: we call that pair the
 
 ![One computer: the browser and the tray talk to the agent on localhost, the agent reads and writes the disks](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/how-one-machine.svg)
 
-## A swarm
+## A fleet
 
-**A swarm** is simply more computers, each with its own agent. Turn on LAN mode and give every computer the same
+**A fleet** is simply more computers, each with its own agent. Turn on LAN mode and give every computer the same
 shared key. The agents find each other with a small beacon on the home network, or you type their addresses. Your
 browser still talks only to its own agent, which passes requests on to the others, so any pane can show any computer.
 There is no central server and no cloud: switch one computer off and the rest carry on. A guest signs in with the guest
 password and sees only the folders you share, read-only.
 
-![Several computers: the browser talks to the desktop's agent, which relays to the laptop and the home server with the shared key; the agents find each other by a beacon on the home network; a guest reaches shared folders read-only](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/how-swarm.svg)
+![Several computers: the browser talks to the desktop's agent, which relays to the laptop and the home server with the shared key; the agents find each other by a beacon on the home network; a guest reaches shared folders read-only](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/how-fleet.svg)
 
 **Settings ▸ Connections** checks all of it for you (LAN mode, the key, the firewall, whether the other machines can
 actually reach this one) and fixes what it can with a button.
