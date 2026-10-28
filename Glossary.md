@@ -1,0 +1,27 @@
+> **Reference** · the words rCommander uses, in one place.
+
+| Word | Meaning |
+|---|---|
+| **Agent** | The small headless service on each computer that does all the work: browses, indexes, copies, runs jobs, serves the web UI. One per machine. |
+| **Web UI** | What you see in the browser. The agent serves it at `http://localhost:8223`. Close it and the work carries on. |
+| **Tray** | The icon by the clock on Windows. Starts and watches the agent, shows jobs that need you. |
+| **Traygent** | The tray plus the agent it looks after. Half tray, half agent, named by someone at 2 a.m. |
+| **Machine** | A computer with an agent. Also called a *peer* when it is not the one you are on. |
+| **LAN mode** | The setting that lets an agent be reached by your other machines. Off by default. |
+| **Shared key** | The one secret every machine of yours knows. Without it, machines do not talk. |
+| **Relay** | Your browser only talks to its own agent; that agent forwards requests to the others. |
+| **Pane** | One file view. Arrange as many as you like, in splits and tabs. |
+| **Personality** | A whole way of working (keys, layout, look) borrowed from another file manager: Total Commander, Midnight Commander, yazi, VS Code and friends. |
+| **Job** | Anything that takes a while: a copy, a conversion, a script. Lives in the agent, shows in the task panel, survives a restart. |
+| **Queue** | The line jobs wait in, one per physical disk, so two copies never fight over the same drive. |
+| **Entry** | One file a job handles, with its outcome. A copy of 5 000 files has 5 000 entries. |
+| **Undo step** | Everything one action did, reversible in one Ctrl+Z, even across machines. |
+| **Index** | The agent's list of every file on its drives, so search answers while you type. |
+| **Walk** | Reading a whole drive to build or re-check the index. |
+| **Change feed** | How the agent hears about changes without walking: the NTFS journal, or a file watcher. |
+| **Dry run** | Doing everything except the doing: plans and logs only. |
+| **Guest** | Someone with the guest password: sees only the folders you share, read-only. |
+| **Share** | A folder a guest may see. |
+| **Built-in script** | One of the eight scripts that ship with rCommander. Read-only; copy it to change it. |
+| **Folder watch** | A rule that runs a script when files change in a folder, with no browser open. |
+| **The Long Walk** | The 24 free wallpapers, and the hike that never happened. [Read it](The-Long-Walk). |

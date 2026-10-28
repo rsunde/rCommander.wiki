@@ -1,0 +1,1 @@
+Checked against rCommander 0.1.3 · Found a mistake? [Open an issue](https://github.com/rsunde/rCommander/issues/new/choose) · Questions: [Discussions](https://github.com/rsunde/rCommander/discussions) · Your files, on every machine you own. Not on ours.
