@@ -16,6 +16,7 @@ This wiki is the long version. The [README](https://github.com/rsunde/rCommander
 |---|---|
 | **try it** | [Five minutes with rCommander](Five-minutes-with-rCommander) |
 | **connect my other machines** | [How it fits together](How-it-fits-together) |
+| **fix or report a problem, tidy storage** | [Logs, reports and storage](Logs-reports-and-storage) |
 | **automate things** | [Your first script](Your-first-script), then the [Cookbook](Cookbook) |
 | **look something up** | [rc reference](rc-reference) · [Script headers](Script-headers) · [Glossary](Glossary) |
 | **understand why** | [How a script runs](How-a-script-runs) |

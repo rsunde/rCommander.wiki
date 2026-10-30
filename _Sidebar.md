@@ -3,6 +3,7 @@
 **Start here**
 - [Five minutes with rCommander](Five-minutes-with-rCommander)
 - [How it fits together](How-it-fits-together)
+- [Logs, reports and storage](Logs-reports-and-storage) · *recipe*
 
 **Automation**
 - [Your first script](Your-first-script) · *tour*

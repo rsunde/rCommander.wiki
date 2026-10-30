@@ -24,6 +24,17 @@ password and sees only the folders you share, read-only.
 
 ![Several computers: the browser talks to the desktop's agent, which relays to the laptop and the home server with the shared key; the agents find each other by a beacon on the home network; a guest reaches shared folders read-only](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/how-fleet.svg)
 
+**The flagship** is optional. Mark one machine as the flagship (**Help > About > Machines**, or **Settings > Machine**)
+and the others follow its lead where machines have to agree, for example who re-picks a colour when two clash. Switch
+it off and they carry on without it; hand the flag to another machine or clear it whenever you like. It is a tie-breaker,
+not a server. Machine colours work the same way: the agents pass the small list around with the shared key, on your
+home network only.
+
+**Honest status.** A machine is *online* only while it answers. One that announces itself but does not answer is
+*unreachable* and says why; one not heard from is *offline* with when it was last seen; if the agent on this computer
+stops answering, a banner says so and the others show as *unknown* until it is back. A folder says *live* only while
+changes really arrive, otherwise *read hh:mm* and why it is not watched.
+
 **Settings ▸ Connections** checks all of it for you (LAN mode, the key, the firewall, whether the other machines can
 actually reach this one) and fixes what it can with a button.
 

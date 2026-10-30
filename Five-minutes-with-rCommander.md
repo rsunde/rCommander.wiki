@@ -43,7 +43,21 @@ left. Close the browser if you like: the copy is a job in the agent and finishes
 Press **Ctrl+Z**. The copy is gone again. Ctrl+Z works for moves, renames, deletes to the recycle bin, unpacked
 archives and whole scripts, even when the files are on another computer.
 
-## 6. Stay current (zero minutes)
+## 6. Open a file in its own app
+
+**Shift+Enter** (or **File > Open with default app**) opens the file in whatever your computer uses for that type,
+when you sit at that computer. A file from another machine opens as a copy; the copy is kept for a while and
+**Tools > Opened copies...** can copy your changes back. From any other device the viewer and downloads work as before.
+
+## 7. Put things where you want them
+
+Panels such as the inspector, the task panel, the undo history and the script console can sit anywhere: drag one by
+its header or tab to the left, right, top or bottom, onto another panel to share it as a tab, out as a floating
+window, or into a pane as a tab. A highlight shows where it will land. **View > Panels** shows or hides each one,
+**Move panel to...** does it from the keyboard, F6 steps through the open ones, and a personality remembers the layout
+(floating windows aside). Each machine also wears its own colour, the same on every machine you use; **View > Machine colours** chooses how loudly.
+
+## 8. Stay current (zero minutes)
 
 When a new version is out, a chip appears in the top bar. Click it (or **Help ▸ Check for updates…**) to read what
 changed since yours, then **Update**, or don't: nothing installs until you click. If the new version does not come up,
@@ -51,6 +65,7 @@ it rolls itself back. **Help ▸ What's new…** shows the notes again any time.
 
 ## Next
 
+- Something wrong? [Fixing and reporting problems](Logs-reports-and-storage).
 - Have another computer? [How it fits together](How-it-fits-together) explains the agents, LAN mode and the shared
   key in one picture each.
 - Like automating things? [Your first script](Your-first-script).

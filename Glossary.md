@@ -8,6 +8,12 @@
 | **Traygent** | The tray plus the agent it looks after. Half tray, half agent, named by someone at 2 a.m. |
 | **Machine** | A computer with an agent. Also called a *peer* when it is not the one you are on. |
 | **Fleet** | All your machines with an agent and the same shared key. Organised, unlike a swarm. |
+| **Flagship** | The one machine you may mark as leading, for when machines must agree on something. Optional; the others carry on without it. |
+| **Machine colour** | The colour and mark each machine wears, the same on every machine you use. |
+| **Dock** | The edges around your panes where panels (inspector, tasks, console...) can sit, as tabs, stacks, floating windows or pane tabs. |
+| **Panel placement** | Where a panel sits. Drag it by its header or tab, or use View > Panels. |
+| **Storage budget** | An optional size limit for rCommander's own data. Over it, the least useful parts are cleared automatically; your own data never is. |
+| **Unreachable** | A machine that announces itself but does not answer. Shown with the reason, not as "online". |
 | **LAN mode** | The setting that lets an agent be reached by your other machines. Off by default. |
 | **Shared key** | The one secret every machine of yours knows. Without it, machines do not talk. |
 | **Relay** | Your browser only talks to its own agent; that agent forwards requests to the others. |
