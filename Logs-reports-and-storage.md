@@ -24,7 +24,7 @@ A failed task keeps its console and error across an agent restart: 90 days for f
 - **Caches** can be cleared safely; they are rebuilt when needed.
 - **History** (logs, finished tasks, undo, snapshots) can be trimmed by age.
 - **Your own data** (settings, scripts, bookmarks, layouts) is never touched.
-- **Opened copies** and a few small files are shown but not cleaned: a copy may hold edits you have not copied back.
+- **Opened copies**: Clean removes only the copies you have not edited; a copy with edits, or one an app still has open, stays. A few small files are shown but never cleaned.
 
 An optional **storage budget** keeps the total under a size you choose by clearing the least useful parts, oldest first, and lists what it did under Recent cleans. Today's log, young tasks and pinned snapshots are left alone. If only your own data is over the budget, you get a notice, not a deletion.
 
@@ -32,7 +32,7 @@ An optional **storage budget** keeps the total under a size you choose by cleari
 
 ## Open a file in its own app
 
-**Shift+Enter** or **File > Open with default app** (Windows also has **Open with...**) opens the file in the app your computer uses for that type, when you are sitting at that computer. Risky types (programs, scripts) ask first. A file on another machine opens as a **copy**; **Tools > Opened copies...** lists them and copies changes back. Unchanged copies are removed after a day, changed ones after a month. Not built yet: Open with... on Linux.
+**Shift+Enter** or **File > Open with default app** (Windows also has **Open with...**) opens the file in the app your computer uses for that type, when you are sitting at that computer. Risky types (programs, scripts) ask first. A file on another machine opens in place when that machine shares its folder over SMB, otherwise as a **copy**; opening the same unchanged file again reuses that copy instead of downloading it again. **Tools > Opened copies...** lists them with the space they take, copies changes back, and has **Remove all unchanged**. Unchanged copies are removed after a day, changed ones after a month. If the other machine's file server runs somewhere rCommander cannot look (Samba in Docker, for example), list its shares under **Settings > Machine > Sharing** on that machine. Not built yet: Open with... on Linux.
 
 ## What the status words mean
 

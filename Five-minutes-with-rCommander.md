@@ -61,7 +61,10 @@ window, or into a pane as a tab. A highlight shows where it will land. **View > 
 
 When a new version is out, a chip appears in the top bar. Click it (or **Help ▸ Check for updates…**) to read what
 changed since yours, then **Update**, or don't: nothing installs until you click. If the new version does not come up,
-it rolls itself back. **Help ▸ What's new…** shows the notes again any time.
+it rolls itself back. **Help ▸ What's new…** shows the notes again any time. With more than one computer, **Help ▸ About ▸ Machines**
+has **Update all**: every machine checks for the release first, shows when it last checked (**Check now** asks again),
+and each one can be updated or rolled back on its own card. A machine that cannot be updated with a click says why and
+gives the command to run.
 
 ## Next
 
