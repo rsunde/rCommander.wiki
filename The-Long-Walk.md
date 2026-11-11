@@ -5,6 +5,9 @@
 **[Download all 24](https://github.com/rsunde/rCommander/releases/tag/wallpapers-1)** · 3840 × 2160 (4K, 16:9),
 JPEG · free to use, share and remix.
 
+Want one behind rCommander itself? **View > Wallpaper** puts a picture, a video or a live scene behind the whole
+window, with a built-in pack that includes a drawn *The Long Walk* that follows your local time of day.
+
 ---
 
 ## How the rCommander wallpapers were made

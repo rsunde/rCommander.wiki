@@ -30,7 +30,10 @@ rCommander can take on the keys and look of the file manager your fingers alread
 Commander, Far, yazi, ranger, nnn, lf, vifm, Explorer, Directory Opus, VS Code. Pick yours in
 **Settings ▸ Appearance ▸ Personality picker**. Press **F1** (or **?**) at any time to see every key of the
 personality you are in. Everything also works with the mouse alone: there is a menu bar, a toolbar and a right-click
-menu for all of it.
+menu for all of it. When the window gets narrow, the bars stay on one line and tuck what does not fit behind a **»**.
+
+The star after each pane's drive button makes the folder a **favourite**: click it for the favourites menu (Ctrl+D in
+Total Commander keys), right-click to add or remove this folder. **Configure...** sorts them into groups.
 
 ## 4. Copy something
 
@@ -43,28 +46,40 @@ left. Close the browser if you like: the copy is a job in the agent and finishes
 Press **Ctrl+Z**. The copy is gone again. Ctrl+Z works for moves, renames, deletes to the recycle bin, unpacked
 archives and whole scripts, even when the files are on another computer.
 
-## 6. Open a file in its own app
+## 6. Find it, wherever it is
+
+The toolbar's **Search** button (or **Ctrl+Alt+F**; Alt+F7 in Total Commander keys) searches the index of every
+machine at once, while you type, newest first. Words find names; chips narrow it to photos, this week, over 1 GB and
+so on. A machine that cannot answer is named with the reason, not quietly skipped. **Enter** puts the results in a
+pane, where they behave like any folder. Names and details only, not what is inside files. Not yet tried on real
+machines.
+
+## 7. Open a file in its own app
 
 **Shift+Enter** (or **File > Open with default app**) opens the file in whatever your computer uses for that type,
-when you sit at that computer. A file from another machine opens as a copy; the copy is kept for a while and
-**Tools > Opened copies...** can copy your changes back. From any other device the viewer and downloads work as before.
+when you sit at that computer. A file from another machine opens over that machine's network share when one reaches
+it, otherwise as a copy; the copy is kept for a while and **Tools > Opened copies...** can copy your changes back.
+From any other device the viewer and downloads work as before.
 
-## 7. Put things where you want them
+## 8. Put things where you want them
 
 Panels such as the inspector, the task panel, the undo history and the script console can sit anywhere: drag one by
 its header or tab to the left, right, top or bottom, onto another panel to share it as a tab, out as a floating
 window, or into a pane as a tab. A highlight shows where it will land. **View > Panels** shows or hides each one,
 **Move panel to...** does it from the keyboard, F6 steps through the open ones, and a personality remembers the layout
 (floating windows aside). Each machine also wears its own colour, the same on every machine you use; **View > Machine colours** chooses how loudly.
+A folder can keep its own look (list mode, thumbnail size, sort, columns): set it up, then
+**View > Folder look > Save this folder's look...**. Leave the folder and your own settings come back.
 
-## 8. Stay current (zero minutes)
+## 9. Stay current (zero minutes)
 
 When a new version is out, a chip appears in the top bar. Click it (or **Help ▸ Check for updates…**) to read what
 changed since yours, then **Update**, or don't: nothing installs until you click. If the new version does not come up,
 it rolls itself back. **Help ▸ What's new…** shows the notes again any time. With more than one computer, **Help ▸ About ▸ Machines**
 has **Update all**: every machine checks for the release first, shows when it last checked (**Check now** asks again),
 and each one can be updated or rolled back on its own card. A machine that cannot be updated with a click says why and
-gives the command to run.
+gives the command to run. Your machines also tell each other when one has spotted a new release ("checked by
+<machine> 12 min ago"); each still checks and verifies it itself before installing. Tested with two computers so far.
 
 ## Next
 

@@ -49,7 +49,9 @@ name only when complete, and a copy cut off by the network or a restart picks up
 Two things follow from "the receiver pulls":
 
 - A copy **from** a machine that is rebooting waits and carries on when it is back. A copy **to** a machine that is
-  off has nobody to run it, so it cannot start.
+  off has nobody to run it, so your own tray agent holds the request (renames and deletes too), shows it as waiting in
+  the task panel, checks the files when that machine is back and then sends it, in the order you asked. Cancel it
+  while it waits if you change your mind. Not yet tried with two real machines.
 - The speed is set by the slowest of: the sender's disk, the network, the receiver's disk. Wi-Fi uploads are often a
   lot slower than downloads, and a nearly full SSD can stall writes. rCommander shows the rate second by second in the
   task panel, so you can see which one it is.

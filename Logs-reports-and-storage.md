@@ -13,17 +13,19 @@ Masking replaces paths, machine names, addresses and e-mail addresses with neutr
 
 ## Logs
 
-rCommander writes a log of what it does into its data folder, one file per day, and removes old ones by itself (Settings > Machine > Logs sets the size and age limits). **Help > Open logs folder** or the same entry in the tray menu opens it; the tray one works even when the agent is stopped.
+rCommander writes a log of what it does into its data folder, one file per day, and removes old ones by itself (Settings > Machine > Logs sets the size and age limits once **Show advanced settings** is on). **Help > Open logs folder** or the same entry in the tray menu opens it; the tray one works even when the agent is stopped.
 
 A failed task keeps its console and error across an agent restart: 90 days for failed tasks, 30 for finished ones. Export its log from the task for the full story, including a timeline.
 
 ## Storage
 
-**Settings > Storage** (also **Tools > Storage...**) lists everything rCommander uses on disk, what each part is for and what clearing it does, before you click.
+**Settings > Storage** (also **Tools > Storage...**) lists everything rCommander uses on disk, what each part is for and what clearing it does, before you click. The rows
+say what they hold: *Search index*, *Files unpacked from archives*, *Copies between machines*, *Task output*,
+*Tray agent log*, *Sessions and signed-in browsers* and so on.
 
 - **Caches** can be cleared safely; they are rebuilt when needed.
 - **History** (logs, finished tasks, undo, snapshots) can be trimmed by age.
-- **Your own data** (settings, scripts, bookmarks, layouts) is never touched.
+- **Your own data** (*Your settings, favourites, scripts, themes*, which holds folder looks and layouts too, and *This machine's settings and keys*) is never touched.
 - **Opened copies**: Clean removes only the copies you have not edited; a copy with edits, or one an app still has open, stays. A few small files are shown but never cleaned.
 
 An optional **storage budget** keeps the total under a size you choose by clearing the least useful parts, oldest first, and lists what it did under Recent cleans. Today's log, young tasks and pinned snapshots are left alone. If only your own data is over the budget, you get a notice, not a deletion.
@@ -32,7 +34,7 @@ An optional **storage budget** keeps the total under a size you choose by cleari
 
 ## Open a file in its own app
 
-**Shift+Enter** or **File > Open with default app** (Windows also has **Open with...**) opens the file in the app your computer uses for that type, when you are sitting at that computer. Risky types (programs, scripts) ask first. A file on another machine opens in place when that machine shares its folder over SMB, otherwise as a **copy**; opening the same unchanged file again reuses that copy instead of downloading it again. **Tools > Opened copies...** lists them with the space they take, copies changes back, and has **Remove all unchanged**. Unchanged copies are removed after a day, changed ones after a month. If the other machine's file server runs somewhere rCommander cannot look (Samba in Docker, for example), list its shares under **Settings > Machine > Sharing** on that machine. Not built yet: Open with... on Linux.
+**Shift+Enter** or **File > Open with default app** opens the file in the app your computer uses for that type, when you are sitting at that computer, and brings that app to the front. Risky types (programs, scripts) ask first; a type with no app says so. A file on another machine opens in place through that machine's network shares first (also ones its rCommander does not list, and drives you mapped to them), but only when the file there is the same; otherwise as a **copy**, and the message says which way it went and why; opening the same unchanged file again reuses that copy instead of downloading it again. **Tools > Opened copies...** lists them with the space they take, copies changes back, and has **Remove all unchanged**. Unchanged copies are removed after a day, changed ones after a month. If the other machine's file server runs somewhere rCommander cannot look (Samba in Docker, for example), list its shares under **Settings > Machine > Sharing** on that machine. **Open with...** is gone for now: Windows does not show its app chooser for the background tray agent.
 
 ## What the status words mean
 
@@ -44,5 +46,7 @@ An optional **storage budget** keeps the total under a size you choose by cleari
 | **unknown** | This computer's own agent stopped answering, so nothing can be said about the others. |
 | **live** | Changes in this folder really arrive. |
 | **read hh:mm** | Read at that time, not watched; the reason is shown. |
+
+Index trouble shows as a small badge next to a pane's machine button (nothing when all is well). Hover it for the details, click it for the per-drive popover. A folder the index cannot read is named there with why: damaged on disk (with the Windows disk check that repairs it and a Copy button) or access denied. **Skip this folder** leaves it out of the index and search.
 
 Related: [How it fits together](How-it-fits-together) · [Glossary](Glossary) · [Five minutes with rCommander](Five-minutes-with-rCommander)

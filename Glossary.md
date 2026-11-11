@@ -18,6 +18,10 @@
 | **Shared key** | The one secret every machine of yours knows. Without it, machines do not talk. |
 | **Relay** | Your browser only talks to its own agent; that agent forwards requests to the others. |
 | **Pane** | One file view. Arrange as many as you like, in splits and tabs. |
+| **Favourite** | A folder you jump to from the star in the pane header (Ctrl+D in Total Commander keys). Groups and separators allowed. Formerly *bookmark*. |
+| **Folder look** | The way one folder (or a pattern of folders) is always shown: list mode, thumbnail size, sort, filter, columns. Your own settings come back when you leave. |
+| **Fleet search** | One search over the index of every machine at once. |
+| **Held request** | A rename, delete or copy for a machine that is off, kept waiting in the task panel and done, after a check, when it is back. |
 | **Personality** | A whole way of working (keys, layout, look) borrowed from another file manager: Total Commander, Midnight Commander, yazi, VS Code and friends. |
 | **Job** | Anything that takes a while: a copy, a conversion, a script. Lives in the agent, shows in the task panel, survives a restart. |
 | **Queue** | The line jobs wait in, one per physical disk, so two copies never fight over the same drive. |
