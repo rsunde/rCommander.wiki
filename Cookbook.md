@@ -24,7 +24,7 @@ All of them change files through normal jobs, so **Ctrl+Z** undoes a whole run.
 1. **Tools ▸ Folder watches…**
 2. Add a watch on the folder (for example your camera import folder), pick the script (**photos-by-date**), set the
    quiet time (how long nothing must change before it runs, default 30 s).
-3. Save. From now on the agent runs it by itself, browser open or not.
+3. Save. From now on the tray agent runs it by itself, browser open or not.
 
 ## Recipe: put one on a toolbar
 

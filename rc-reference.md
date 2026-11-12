@@ -20,7 +20,7 @@ What `rc.marked()`, `rc.list()`, `rc.stat()` and the verbs return.
 |---|---|---|
 | `path` | string | Machine-qualified path (bare on this machine) |
 | `machine` | string | The machine's display name |
-| `machineId` | string | The agent id |
+| `machineId` | string | The tray agent's id |
 | `localPath` | string | The path as that machine sees it |
 | `dir` | string | Machine-qualified containing folder |
 | `name` / `stem` / `ext` | string | `photo.jpg` / `photo` / `.jpg` |

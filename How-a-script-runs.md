@@ -3,13 +3,13 @@
 
 ## The short version
 
-Your browser sends the script's text to **your own agent**. The agent runs it in a JavaScript engine
+Your browser sends the script's text to **your own tray agent**. The tray agent runs it in a JavaScript engine
 ([Jint](https://github.com/sebastienros/jint)) on a thread of its own, as a **job** of kind *script*. Every `rc.*`
-call that touches files becomes a **child job** on the agent of the machine that holds those files. The script waits
+call that touches files becomes a **child job** on the tray agent of the machine that holds those files. The script waits
 for its children, reads their answers, and carries on. When it ends, everything it did is one **undo step**.
 
 ```
-browser ──► your agent ── runs the script (Jint) ──┬─► child job on this machine   (rc.mkdir D:\inbox)
+browser ──► your tray agent ── runs the script (Jint) ──┬─► child job on this machine   (rc.mkdir D:\inbox)
                                                    ├─► child job on home-server     (rc.move home-server:/srv/a …)
                                                    └─► child job on laptop          (rc.copy … laptop:C:\Backup)
 ```
@@ -17,10 +17,10 @@ browser ──► your agent ── runs the script (Jint) ──┬─► child
 ## What the script can and cannot reach
 
 The script sees **only `rc`**. There is no `require`, no `fetch`, no file system object, no timers beyond
-`rc.sleep`. Everything goes through the agent as JSON, which means:
+`rc.sleep`. Everything goes through the tray agent as JSON, which means:
 
-- a script cannot read a file the agent would not let you read;
-- every change shows up in the task panel, lands in a disk queue, can be paused and survives an agent restart, exactly
+- a script cannot read a file the tray agent would not let you read;
+- every change shows up in the task panel, lands in a disk queue, can be paused and survives a tray agent restart, exactly
   like a copy you started by hand;
 - a guest can never run one. Scripts are for the owner.
 
@@ -57,7 +57,7 @@ All of them are machine settings under `Scripts:`. Hitting one ends the script a
 
 ## Where scripts live
 
-Saved scripts are part of your profile on the agent, so every browser you sign in from has them, and they become
+Saved scripts are part of your profile on the tray agent, so every browser you sign in from has them, and they become
 commands (`script.<name>`), palette entries, keys (`@key`) and toolbar buttons (`@toolbar`). Eight more ship with
 rCommander as **built-ins**: read-only, listed in their own group, and you can *Copy to my scripts* to change one.
 A saved script with the same name overrides the built-in; delete your copy and the original comes back.

@@ -56,7 +56,7 @@ machine-qualified path. `rc.argv` has the same values as text, in declaration or
 ### The form
 
 Running a script with `@arg` lines opens a form prefilled with the values you used last time (else the defaults).
-**Enter** runs, **Alt+Enter** does a dry run, **Esc** cancels. Wrong values come back from the agent per field.
+**Enter** runs, **Alt+Enter** does a dry run, **Esc** cancels. Wrong values come back from the tray agent per field.
 A toolbar button can carry preset values and then runs without the form: **Shift+click** opens it anyway,
 **Alt+click** is a dry run.
 

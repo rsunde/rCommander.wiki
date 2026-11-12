@@ -22,7 +22,7 @@ when you log in, and tells you where everything went. Everything it does is in t
 
 ## 2. Open it
 
-Go to <http://localhost:8223>. That is the agent on your own computer serving the app; nothing has left the house.
+Go to <http://localhost:8223>. That is the tray agent on your own computer serving the app; nothing has left the house.
 
 ## 3. Make it feel like home
 
@@ -39,7 +39,7 @@ Total Commander keys), right-click to add or remove this folder. **Configure...*
 
 Open two panes side by side (most personalities start that way). Mark a file in one, and press the copy key of your
 personality (F5 in Total Commander style; F1 shows yours). The task panel shows the copy, its speed and what is
-left. Close the browser if you like: the copy is a job in the agent and finishes anyway.
+left. Close the browser if you like: the copy is a job in the tray agent and finishes anyway.
 
 ## 5. Change your mind
 
@@ -84,7 +84,7 @@ gives the command to run. Your machines also tell each other when one has spotte
 ## Next
 
 - Something wrong? [Fixing and reporting problems](Logs-reports-and-storage).
-- Have another computer? [How it fits together](How-it-fits-together) explains the agents, LAN mode and the shared
+- Have another computer? [How it fits together](How-it-fits-together) explains the tray agents, LAN mode and the shared
   key in one picture each.
 - Like automating things? [Your first script](Your-first-script).
 - Want the mountains? [The Long Walk](The-Long-Walk).

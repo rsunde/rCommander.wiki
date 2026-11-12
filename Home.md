@@ -2,13 +2,13 @@
 
 **Every file on every computer you own. One window. Instantly.**
 
-rCommander is a file manager for people with more than one computer. Each machine runs a small agent; any browser
+rCommander is a file manager for people with more than one computer. Each machine runs a small tray agent; any browser
 in the house opens all of them side by side, copies between them directly, searches them instantly and undoes your
 mistakes. No cloud, no account, nothing about your files leaves your home.
 
 This wiki is the long version. The [README](https://github.com/rsunde/rCommander#readme) is the trailer.
 
-![One computer: the browser and the tray talk to the agent on localhost, the agent reads and writes the disks](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/how-one-machine.svg)
+![One computer: the browser and the tray talk to the tray agent on localhost, the tray agent reads and writes the disks](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/how-one-machine.svg)
 
 ## Pick a door
 

@@ -6,16 +6,16 @@ A file manager that keeps logs is a file manager that can explain itself. This o
 
 1. **Help > Report a problem...** (on a failed task: **Report this...**). If rCommander stopped unexpectedly last time, it says so and offers the same dialog.
 2. Choose how much of the past to include (the last 30 minutes, 2 hours or 24 hours, or the window around the failed task).
-3. **Read every file in the preview.** The bundle holds a summary, the setup, the task's console and failure, the agent log, recent browser activity and the settings.
+3. **Read every file in the preview.** The bundle holds a summary, the setup, the task's console and failure, the tray agent log, recent browser activity and the settings.
 4. Save the zip, then post it in the prefilled GitHub issue. **Nothing is sent by rCommander.** You decide what leaves, and whether it does.
 
 Masking replaces paths, machine names, addresses and e-mail addresses with neutral tokens. It is **best effort**: a word in free text can slip through, which is why the preview exists. Passwords and keys are always removed, masked or not. If something personal is still in there, switch masking on, rebuild, and read again.
 
 ## Logs
 
-rCommander writes a log of what it does into its data folder, one file per day, and removes old ones by itself (Settings > Machine > Logs sets the size and age limits once **Show advanced settings** is on). **Help > Open logs folder** or the same entry in the tray menu opens it; the tray one works even when the agent is stopped.
+rCommander writes a log of what it does into its data folder, one file per day, and removes old ones by itself (Settings > Machine > Logs sets the size and age limits once **Show advanced settings** is on). **Help > Open logs folder** or the same entry in the tray menu opens it; the tray one works even when the tray agent is stopped.
 
-A failed task keeps its console and error across an agent restart: 90 days for failed tasks, 30 for finished ones. Export its log from the task for the full story, including a timeline.
+A failed task keeps its console and error across a tray agent restart: 90 days for failed tasks, 30 for finished ones. Export its log from the task for the full story, including a timeline.
 
 ## Storage
 
@@ -30,7 +30,7 @@ say what they hold: *Search index*, *Files unpacked from archives*, *Copies betw
 
 An optional **storage budget** keeps the total under a size you choose by clearing the least useful parts, oldest first, and lists what it did under Recent cleans. Today's log, young tasks and pinned snapshots are left alone. If only your own data is over the budget, you get a notice, not a deletion.
 
-**Move...** shows the commands for putting the data folder on another disk. It only shows them; you run them. They stop the agent, copy, check and restart it, so test them on something unimportant first. rCommander has not yet run these on a real machine of ours, and installs that live in a system folder get no commands, just a note on how to do it by hand.
+**Move...** shows the commands for putting the data folder on another disk. It only shows them; you run them. They stop the tray agent, copy, check and restart it, so test them on something unimportant first. rCommander has not yet run these on a real machine of ours, and installs that live in a system folder get no commands, just a note on how to do it by hand.
 
 ## Open a file in its own app
 
@@ -43,7 +43,7 @@ An optional **storage budget** keeps the total under a size you choose by cleari
 | **online** | The machine answered recently. |
 | **unreachable** | It announces itself but does not answer; the reason is shown (refuses, no answer, rejects the key). |
 | **offline** | Not heard from; shows when it was last seen. |
-| **unknown** | This computer's own agent stopped answering, so nothing can be said about the others. |
+| **unknown** | This computer's own tray agent stopped answering, so nothing can be said about the others. |
 | **live** | Changes in this folder really arrive. |
 | **read hh:mm** | Read at that time, not watched; the reason is shown. |
 

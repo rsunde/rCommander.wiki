@@ -5,7 +5,7 @@ Your Downloads folder is a crime scene. Installers from 2019, three copies of th
 `final_FINAL_v2(1).zip`. We are not going to judge. We are going to write a script that sorts it into folders by
 type, and only touches files older than a week, because the thing you downloaded five minutes ago is still evidence.
 
-Scripts are JavaScript. They run inside the agent, not in your browser, so they keep running when you close the tab,
+Scripts are JavaScript. They run inside the tray agent, not in your browser, so they keep running when you close the tab,
 and every file operation they do is a normal rCommander job: queued, resumable, visible in the task panel, undoable.
 
 ## 1. Open the editor
@@ -31,7 +31,7 @@ rc.log(files.length, 'files here')
 for (const f of files.slice(0, 5)) rc.log(f.name, f.size, 'bytes')
 ```
 
-`rc.list` is *async*: it asks the agent, so you `await` it. Every entry has `name`, `ext`, `size`, `mtime`, `isDir` and
+`rc.list` is *async*: it asks the tray agent, so you `await` it. Every entry has `name`, `ext`, `size`, `mtime`, `isDir` and
 a `path` that works on any of your machines.
 
 ## 4. The real thing
@@ -53,7 +53,7 @@ const kinds = {
   Video: ['.mp4', '.mkv', '.mov'],
 }
 const kindOf = (ext) => Object.keys(kinds).find((k) => kinds[k].includes(ext.toLowerCase())) || 'Other'
-// Agent times have seven decimals; JavaScript's Date wants three.
+// Tray agent times have seven decimals; JavaScript's Date wants three.
 const when = (e) => (e.mtime ? Date.parse(e.mtime.replace(/(\.\d{3})\d+/, '$1')) : Date.now())
 
 rc.steps(['Look', 'Sort'])
