@@ -55,7 +55,7 @@ tried your setup, add yours to theirs.
 - **Windows 10**, **Windows on ARM**, **Linux on ARM** (a Raspberry Pi counts).
 - **Opening files in their app on Linux** (Wayland and X11 desktops), and on Windows with the agent elevated.
 - **Firefox and Safari.** Most testing happens in Chrome and Edge. Installing rCommander as an app
-  (Help ▸ Install rCommander as an app…) has not been seen working anywhere yet.
+  (Help ▸ Install rCommander as an app…) works in Edge on Windows; Chrome, Linux and phones have not been tried.
 
 ### Disks and file systems
 
