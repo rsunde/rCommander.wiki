@@ -8,6 +8,12 @@ mistakes. No cloud, no account, nothing about your files leaves your home.
 
 This wiki is the long version. The [README](https://github.com/rsunde/rCommander#readme) is the trailer.
 
+rCommander is a family project with a memory: releases come with stories, and the stories carry on here, in the
+[release notes](https://github.com/rsunde/rCommander/releases), in the
+[issues](https://github.com/rsunde/rCommander/issues) and
+[discussions](https://github.com/rsunde/rCommander/discussions), and inside rCommander itself. Take your time and look
+around; the [Call to Arms](Call-to-Arms) is a good place to join in.
+
 ![One computer: the browser and the tray talk to the tray agent on localhost, the tray agent reads and writes the disks](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/how-one-machine.svg)
 
 ## Pick a door
