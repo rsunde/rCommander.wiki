@@ -93,8 +93,46 @@ Thank you. You are braver than our test suite.
 
 ---
 
+## Badges
+
+Testing is thankless work. Not here. Badges are handed out by hand, by a person, when a release credits you, and they
+are shown next to your name on the Testers list. Think you earned one? Say so in your report: *"claiming Fleet
+Admiral"*. Bring evidence. Screenshots of forty machines are evidence. Stories about forty machines are stories.
+
+**For finding things**
+
+| Badge | For |
+|---|---|
+| **First Blood** | The very first test report anyone ever sends. There is only one. |
+| **Bug Hunter** | A report that led to a fix. |
+| **Exterminator** | Five reports that led to fixes. |
+| **Ghost Buster** | Pinning down a bug that only happens sometimes, with the steps that make it happen every time. |
+| **Cliffhanger** | Finding a bug that could lose or damage files, before it did. The highest honour on this page. |
+| **Rubber Duck** | Proving the guide or the wiki wrong. The docs are code too. |
+
+**For going where we cannot**
+
+| Badge | For |
+|---|---|
+| **It Just Worked** | Confirming a setup we do not have, with nothing broken. Rare, valuable, and slightly suspicious. |
+| **Fleet Admiral** | rCommander on 10 or more machines at once, talking to each other. |
+| **Grand Admiral** | 100 or more. |
+| **The Armada** | 10 000 machines. We do not know how you did it. We do not want to know what it cost. Here is your badge. |
+| **Disk Hoarder** | 100 or more drives, mounts or datasets on one machine, and the drive list still makes sense to you. |
+| **Ten Million** | An index of ten million files or more, searched, with how long it took. |
+| **Penguin Wrangler** | A Linux distribution we have never run it on. |
+| **Pi in the Sky** | Running it on a Raspberry Pi, or anything else smaller than a sandwich. |
+| **Polyglot** | Testing with a keyboard layout or language we do not have. |
+| **Long Walker** | A test report on three releases in a row. |
+
+New badges get invented when someone does something nobody planned for. That is the best way to get one.
+
+---
+
 ## Testers
 
 The people who risked their files so yours would not have to. Named with their permission, newest first.
 
-*Nobody yet. The first name here is yours to take.*
+| Tester | Badges | First report |
+|---|---|---|
+| *Nobody yet* | *The first name here is yours to take, along with First Blood.* | |
