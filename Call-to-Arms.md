@@ -19,6 +19,14 @@ for anything you tried, worked or not. Something clearly broken can go straight 
 [install and test guide](https://github.com/rsunde/rCommander/blob/main/docs/install-and-test-guide.md) has
 step-by-step tests for everything; its last "New in" part covers the latest release.
 
+**Every report is public.** Anyone can read it, so leave out anything you would not put on a noticeboard: real
+names of people, private paths, addresses, keys. The problem report zip masks most of that for you, and you can read
+it before you attach it.
+
+**Credit where it is due.** When your report finds a bug, confirms something works on a setup we do not have, or
+leads to a fix, you are named by your GitHub name in that release's notes and on the [Testers](#testers) list below.
+Tick the box in the form to be named; without it, your report still counts, quietly. And when the bug was ours, the release notes say so.
+
 ---
 
 ## What we cannot test ourselves
@@ -82,3 +90,11 @@ Help ▸ Report a problem… builds a zip with the details we need, with paths, 
 can read every file in it before it goes anywhere, and nothing is sent by rCommander itself.
 
 Thank you. You are braver than our test suite.
+
+---
+
+## Testers
+
+The people who risked their files so yours would not have to. Named with their permission, newest first.
+
+*Nobody yet. The first name here is yours to take.*
