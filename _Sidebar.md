@@ -18,3 +18,6 @@
 **Bonus**
 - [The Long Walk](The-Long-Walk)
 - [The Long Roll Call](The-Long-Roll-Call)
+
+**Help wanted**
+- [Call to Arms](Call-to-Arms)

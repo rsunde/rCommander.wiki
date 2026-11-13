@@ -22,6 +22,7 @@ This wiki is the long version. The [README](https://github.com/rsunde/rCommander
 | **understand why** | [How a script runs](How-a-script-runs) |
 | **get free mountains** | [The Long Walk](The-Long-Walk) |
 | **meet forty machines** | [The Long Roll Call](The-Long-Roll-Call) |
+| **help us test** | [Call to Arms](Call-to-Arms): what we cannot test ourselves, and how to report |
 
 ## How this wiki is built
 
