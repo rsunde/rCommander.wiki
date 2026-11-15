@@ -2,7 +2,13 @@
 
 ## 1. Install it (one minute, mostly unzipping)
 
-Download the zip from [Releases](https://github.com/rsunde/rCommander/releases/latest), unzip it, and in that folder run:
+**Windows 10 / 11, the easy way:** download `rCommander-Setup.exe` and the zip from
+[Releases](https://github.com/rsunde/rCommander/releases/latest) into one folder and double-click the exe. It shows
+every step first, installs, and then helps you connect your other computers. It is new, so it is worth testing a bit,
+but it should work fine. Windows may say "Windows protected your PC" (the exe is not signed): **More info**, then
+**Run anyway**.
+
+**By hand:** download the zip, unzip it, and in that folder run:
 
 **Windows 10 / 11** (PowerShell as administrator):
 
@@ -10,7 +16,7 @@ Download the zip from [Releases](https://github.com/rsunde/rCommander/releases/l
 powershell -ExecutionPolicy Bypass -File .\setup.ps1 install
 ```
 
-**Linux:**
+**Linux** (no setup program, and none needed at the moment; macOS is not supported yet):
 
 ```bash
 bash setup.sh install

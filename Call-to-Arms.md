@@ -49,6 +49,9 @@ tried your setup, add yours to theirs.
 
 [Report a test of this](https://github.com/rsunde/rCommander/issues/new?template=test_report.yml&title=%5BTest%5D%20System%20or%20install%3A%20)
 
+- **The Windows setup program** (`rCommander-Setup.exe`, new): a first install, an update, a repair, an uninstall from
+  Installed apps, and the Connect screen on two computers. It has been tried on one Windows 11 PC so far (dry runs and a
+  real repair); Part 15 of the install and test guide lists every check.
 - **Linux distributions** other than an Arch-based one, especially Debian/Ubuntu and Fedora, and the install for every
   user of the machine (`setup.sh --system`).
 - **Starting at login:** the Windows logon tasks and the Linux user and system services that setup creates.
