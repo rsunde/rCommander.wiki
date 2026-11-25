@@ -1,6 +1,6 @@
 # rCommander
 
-**Every file on every computer you own. One window. Instantly.**
+**Every file on every computer you own, in one window.**
 
 rCommander is a file manager for people with more than one computer. Each machine runs a small tray agent; any browser
 in the house opens all of them side by side, copies between them directly, searches them instantly and undoes your
