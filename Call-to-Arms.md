@@ -1,7 +1,5 @@
 > **Help wanted** · we have two computers. You have others. Let us borrow them, a little.
 
-<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
-
 ## Call to Arms
 
 rCommander is tested on exactly two machines: one Windows 11 desktop and one Linux server. They are good machines.

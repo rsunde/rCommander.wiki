@@ -1,7 +1,5 @@
 > **Reference** · the words rCommander uses, in one place.
 
-<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
-
 | Word | Meaning |
 |---|---|
 | **Tray agent** | The small headless service on each computer that does all the work: browses, indexes, copies, runs jobs, serves the web UI. One per machine. |
@@ -12,7 +10,7 @@
 | **Flagship** | The one machine you may mark as leading, for when machines must agree on something. Optional; the others carry on without it. |
 | **Machine colour** | The colour and mark each machine wears, the same on every machine you use. |
 | **Dock** | The edges around your panes where panels (inspector, tasks, console...) can sit, as tabs, stacks, floating windows or pane tabs. |
-| **Panel placement** | Where a panel sits. Drag it by its header or tab, or use View > Panels. |
+| **Panel placement** | Where a panel sits. Drag it by its header or tab, or use **View ▸ Panels**. |
 | **Storage budget** | An optional size limit for rCommander's own data. Over it, the least useful parts are cleared automatically; your own data never is. |
 | **Unreachable** | A machine that announces itself but does not answer. Shown with the reason, not as "online". |
 | **LAN mode** | The setting that lets a tray agent be reached by your other machines. Off by default. |

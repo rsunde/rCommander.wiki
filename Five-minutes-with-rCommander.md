@@ -1,7 +1,5 @@
 > **Tour** · five minutes · you end up with rCommander running, a copy done, a copy undone, and updates in hand.
 
-<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
-
 ## 1. Install it (one minute, mostly unzipping)
 
 **Windows 10 / 11, the easy way:** download `rCommander-Setup.exe` and the zip from
@@ -87,13 +85,13 @@ window, or into a pane as a tab. A highlight shows where it will land. **View �
 **Move panel to...** does it from the keyboard, F6 steps through the open ones, and a personality remembers the layout
 (floating windows aside). Each machine also wears its own colour, the same on every machine you use; **View ▸ Machine colours** chooses how loudly.
 A folder can keep its own look (list mode, thumbnail size, sort, columns): set it up, then
-**View ▸ Folder look ▸ Save this folder's look…**. Leave the folder and your own settings come back.
+right-click an empty part of the list ▸ **Save this folder’s look…**. Leave the folder and your own settings come back.
 
 ## 9. Stay current (zero minutes)
 
 When a new version is out, a chip appears in the top bar. Click it (or **Help ▸ Check for updates…**) to read what
 changed since yours, then **Update**, or don't: nothing installs until you click. If the new version does not come up,
-it rolls itself back. **Help ▸ What's new…** shows the notes again any time. With more than one computer, **Help ▸ About ▸ Machines**
+it rolls itself back. **Help ▸ What's new…** shows the notes again any time. With more than one computer, **Help ▸ About rCommander… ▸ System**
 has **Update all**: every machine checks for the release first, shows when it last checked (**Check now** asks again),
 and each one can be updated or rolled back on its own card. A machine that cannot be updated with a click says why and
 gives the command to run. Your machines also tell each other when one has spotted a new release ("checked by

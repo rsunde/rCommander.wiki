@@ -1,8 +1,6 @@
 > **Tour** · about 15 minutes · you end up with a toolbar button that tidies a Downloads folder, with a form, a
 > dry run, a progress bar and an undo.
 
-<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
-
 Your Downloads folder is a crime scene. Installers from 2019, three copies of the same PDF, a file called
 `final_FINAL_v2(1).zip`. We are not going to judge. We are going to write a script that sorts it into folders by
 type, and only touches files older than a week, because the thing you downloaded five minutes ago is still evidence.

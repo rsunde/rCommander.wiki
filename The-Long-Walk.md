@@ -1,13 +1,11 @@
 > **Bonus** · 24 wallpapers in 4K, free, and the story of the hike.
 
-<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
-
 ![The Long Walk: a few of the 24 wallpapers](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/wallpapers.jpg)
 
 **[Download all 24](https://github.com/rsunde/rCommander/releases/tag/wallpapers-1)** · 3840 × 2160 (4K, 16:9),
 JPEG · free to use, share and remix.
 
-Want one behind rCommander itself? **View > Wallpaper** puts a picture, a video or a live scene behind the whole
+Want one behind rCommander itself? **View ▸ Wallpaper** puts a picture, a video or a live scene behind the whole
 window, with a built-in pack that includes a drawn *The Long Walk* that follows your local time of day.
 
 ---
@@ -76,7 +74,7 @@ Enjoy them on your desktop.
 ---
 
 *P.S. A confession, because this is a file manager and we keep honest metadata: no boots were harmed. Every one of
-these landscapes was drawn by about seventy lines of Python. The sky is a gradient, the sun is a circle with a glow,
+these landscapes was drawn by about ninety lines of Python. The sky is a gradient, the sun is a circle with a glow,
 and each mountain ridge is nine sine waves stacked on top of each other until they look like rock. The lakes are the
 mountains, flipped. The grain and the dark corners are there so they feel like photographs. The walk was still worth
 it.*

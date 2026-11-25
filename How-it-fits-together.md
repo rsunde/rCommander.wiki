@@ -1,7 +1,5 @@
 > **Under the hood** · one computer, then many. Three pictures, no buzzwords.
 
-<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
-
 ## One computer
 
 **The tray agent** is a small headless service, one per computer, on Windows and Linux (both full homes: the whole test
@@ -27,7 +25,7 @@ password and sees only the folders you share, read-only.
 
 ![Several computers: the browser talks to the desktop's tray agent, which relays to the laptop and the home server with the shared key; the tray agents find each other by a beacon on the home network; a guest reaches shared folders read-only](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/how-fleet.svg)
 
-**The flagship** is optional. Mark one machine as the flagship (**Help > About > Machines**, or **Settings > Machine**)
+**The flagship** is optional. Mark one machine as the flagship (right-click its machine button ▸ **Make this the flagship**, **Help ▸ About rCommander… ▸ System**, or **Settings ▸ Machine**)
 and the others follow its lead where machines have to agree, for example who re-picks a colour when two clash. Switch
 it off and they carry on without it; hand the flag to another machine or clear it whenever you like. It is a tie-breaker,
 not a server. Machine colours work the same way: the tray agents pass the small list around with the shared key, on your
@@ -69,7 +67,7 @@ recycle bin on it.
 
 A device can only be used by one program at a time. On Linux with KDE, rCommander shares it with Dolphin through
 KDE's own service; elsewhere, a device another program holds says which program has it and offers Retry. rCommander
-lets go of a device 30 seconds after you last used it (**Go ▸ Release this MTP device** lets go at once). A computer
+lets go of a device 30 seconds after you last used it (right-click the device's drive button ▸ **Release device** lets go at once). A computer
 without a desktop session, such as a home server, is not supported for devices. Tried with one e-reader on the Linux
 boot of one PC so far; Windows and other devices are still to be tried.
 

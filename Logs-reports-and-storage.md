@@ -1,7 +1,5 @@
 > **Recipe** · when something goes wrong, or when rCommander is using more disk than you expected. Results: a report you can post, a log you can read, a data folder you understand.
 
-<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
-
 A file manager that keeps logs is a file manager that can explain itself. This one does, politely and in a folder you can open.
 
 ## Report a problem
