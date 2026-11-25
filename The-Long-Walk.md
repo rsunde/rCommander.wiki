@@ -1,5 +1,7 @@
 > **Bonus** · 24 wallpapers in 4K, free, and the story of the hike.
 
+<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
+
 ![The Long Walk: a few of the 24 wallpapers](https://raw.githubusercontent.com/rsunde/rCommander/main/docs/images/wallpapers.jpg)
 
 **[Download all 24](https://github.com/rsunde/rCommander/releases/tag/wallpapers-1)** · 3840 × 2160 (4K, 16:9),

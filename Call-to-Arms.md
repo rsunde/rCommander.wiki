@@ -1,5 +1,7 @@
 > **Help wanted** · we have two computers. You have others. Let us borrow them, a little.
 
+<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
+
 ## Call to Arms
 
 rCommander is tested on exactly two machines: one Windows 11 desktop and one Linux server. They are good machines.
@@ -70,6 +72,17 @@ tried your setup, add yours to theirs.
 - **Very large indexes:** ten million files and up, on one drive or across several.
 - **Network shares:** NAS boxes of every brand, Samba in a container, NFS mounts, shares with odd permissions.
 
+### Phones, tablets and e-readers
+
+[Report a test of this](https://github.com/rsunde/rCommander/issues/new?template=test_report.yml&title=%5BTest%5D%20Device%3A%20)
+
+- **Any device that is not a Supernote Nomad.** Phones, tablets and e-readers of every brand: does it show up as a
+  drive, and do copying both ways, new folder, rename and delete work? Test on a copy of files you can lose: there is
+  no undo and no recycle bin on a device.
+- **Windows.** Devices on Windows have not been tried with a real device at all.
+- **Linux without KDE**, or with GNOME's own device service holding it: does rCommander name the program and offer
+  Retry?
+
 ### Media and the rest
 
 [Report a test of this](https://github.com/rsunde/rCommander/issues/new?template=test_report.yml&title=%5BTest%5D%20)
@@ -77,6 +90,7 @@ tried your setup, add yours to theirs.
 - **Video playback** through a GPU: AMD, Intel and NVIDIA encoders, older drivers, 10-bit and HDR files.
 - **Music Assistant** servers and speakers other than ours.
 - **Ebooks:** MOBI and AZW3 files from different sources, very large EPUBs.
+- **Word, LibreOffice and RTF documents** that look wrong in the viewer: a page that is not what Word shows you.
 - **Keyboard layouts** of every country, and screen readers or keyboard-only use.
 - **Small screens, tablets and touch**, very large or very high-DPI screens.
 - **VS Code themes** from the gallery: any theme that looks wrong after import.

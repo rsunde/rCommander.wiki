@@ -1,5 +1,7 @@
 > **Tour** · five minutes · you end up with rCommander running, a copy done, a copy undone, and updates in hand.
 
+<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
+
 ## 1. Install it (one minute, mostly unzipping)
 
 **Windows 10 / 11, the easy way:** download `rCommander-Setup.exe` and the zip from
@@ -16,7 +18,8 @@ but it should work fine. Windows may say "Windows protected your PC" (the exe is
 powershell -ExecutionPolicy Bypass -File .\setup.ps1 install
 ```
 
-**Linux** (no setup program, and none needed at the moment; macOS is not supported yet):
+**Linux** (no setup program, and none needed at the moment; macOS is not supported yet). Linux is a full home, not a
+guest room: the whole test suite runs there too, natively, on every change.
 
 ```bash
 bash setup.sh install
@@ -43,9 +46,14 @@ Total Commander keys), right-click to add or remove this folder. **Configure...*
 
 ## 4. Copy something
 
-Open two panes side by side (most personalities start that way). Mark a file in one, and press the copy key of your
+Open two panes side by side (most personalities start that way; otherwise the split buttons sit right after the last
+tab). Mark a file in one, and press the copy key of your
 personality (F5 in Total Commander style; F1 shows yours). The task panel shows the copy, its speed and what is
 left. Close the browser if you like: the copy is a job in the tray agent and finishes anyway.
+
+A phone, tablet or e-reader plugged into one of your computers shows up as a drive too, under its own name. Copying
+to and from it, new folder, rename and delete work; there is no undo and no recycle bin on a device, so a delete there
+is for good. Tried with one e-reader (a Supernote Nomad, on Linux) so far.
 
 ## 5. Change your mind
 
@@ -62,20 +70,24 @@ machines.
 
 ## 7. Open a file in its own app
 
-**Shift+Enter** (or **File > Open with default app**) opens the file in whatever your computer uses for that type,
+**Shift+Enter** (or right-click ▸ **Open with default app**) opens the file in whatever your computer uses for that type,
 when you sit at that computer. A file from another machine opens over that machine's network share when one reaches
-it, otherwise as a copy; the copy is kept for a while and **Tools > Opened copies...** can copy your changes back.
+it, otherwise as a copy; the copy is kept for a while and **Tools ▸ Opened copies…** can copy your changes back.
 From any other device the viewer and downloads work as before.
+
+The viewer shows Word documents as real pages, with their margins, headers and footnotes, and LibreOffice and RTF
+documents formatted on a white page. **Enter** on a document still opens it in its own app when there is one;
+otherwise it opens in the viewer instead of downloading.
 
 ## 8. Put things where you want them
 
 Panels such as the inspector, the task panel, the undo history and the script console can sit anywhere: drag one by
 its header or tab to the left, right, top or bottom, onto another panel to share it as a tab, out as a floating
-window, or into a pane as a tab. A highlight shows where it will land. **View > Panels** shows or hides each one,
+window, or into a pane as a tab. A highlight shows where it will land. **View ▸ Panels** shows or hides each one,
 **Move panel to...** does it from the keyboard, F6 steps through the open ones, and a personality remembers the layout
-(floating windows aside). Each machine also wears its own colour, the same on every machine you use; **View > Machine colours** chooses how loudly.
+(floating windows aside). Each machine also wears its own colour, the same on every machine you use; **View ▸ Machine colours** chooses how loudly.
 A folder can keep its own look (list mode, thumbnail size, sort, columns): set it up, then
-**View > Folder look > Save this folder's look...**. Leave the folder and your own settings come back.
+**View ▸ Folder look ▸ Save this folder's look…**. Leave the folder and your own settings come back.
 
 ## 9. Stay current (zero minutes)
 

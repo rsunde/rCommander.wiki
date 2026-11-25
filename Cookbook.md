@@ -1,5 +1,7 @@
 > **Recipes** · scripts that ship with rCommander, and how to make them yours.
 
+<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
+
 Eight scripts come built in. Find them in the script picker and the palette under **Built-in scripts**, or put them on
 a toolbar. Each one asks for its options in a form, works on the marked items (else the cursor folder, else the pane's
 folder) and **does a proper dry run** (Alt+Enter on the form), so you can see the plan before anything moves.

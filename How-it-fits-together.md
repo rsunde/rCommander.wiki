@@ -1,8 +1,11 @@
 > **Under the hood** · one computer, then many. Three pictures, no buzzwords.
 
+<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
+
 ## One computer
 
-**The tray agent** is a small headless service, one per computer, on Windows and Linux. It does all the work: browses,
+**The tray agent** is a small headless service, one per computer, on Windows and Linux (both full homes: the whole test
+suite runs on each). It does all the work: browses,
 indexes, searches, copies, runs the jobs and keeps the undo history. It also serves the web UI. Until you turn on
 LAN mode it listens only on the computer itself.
 
@@ -55,5 +58,19 @@ Two things follow from "the receiver pulls":
 - The speed is set by the slowest of: the sender's disk, the network, the receiver's disk. Wi-Fi uploads are often a
   lot slower than downloads, and a nearly full SSD can stall writes. rCommander shows the rate second by second in the
   task panel, so you can see which one it is.
+
+## A phone on the desk
+
+**A phone, tablet or e-reader** belongs to the computer it is plugged into. That computer's tray agent shows it as a
+drive (one per storage, under the device's own name), and every other machine browses it through that tray agent,
+like any other drive of that machine. Copies go between the device and a disk of the same computer; to get a file
+from the device to another machine, copy it to a disk first. A device is never indexed, and there is no undo and no
+recycle bin on it.
+
+A device can only be used by one program at a time. On Linux with KDE, rCommander shares it with Dolphin through
+KDE's own service; elsewhere, a device another program holds says which program has it and offers Retry. rCommander
+lets go of a device 30 seconds after you last used it (**Go ▸ Release this MTP device** lets go at once). A computer
+without a desktop session, such as a home server, is not supported for devices. Tried with one e-reader on the Linux
+boot of one PC so far; Windows and other devices are still to be tried.
 
 Related: [Glossary](Glossary) · [Five minutes with rCommander](Five-minutes-with-rCommander)

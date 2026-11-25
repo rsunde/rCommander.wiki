@@ -1,6 +1,8 @@
 > **Under the hood** · where your code actually runs, and why it is allowed to rename files on a machine you are not
 > sitting at.
 
+<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
+
 ## The short version
 
 Your browser sends the script's text to **your own tray agent**. The tray agent runs it in a JavaScript engine

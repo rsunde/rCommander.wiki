@@ -1,5 +1,7 @@
 > **Reference** · the words rCommander uses, in one place.
 
+<!-- TODO(menu cut): the second menu cut is in progress (no command in two menus besides the core basics). Check every menu path on this page against the menus once it lands. -->
+
 | Word | Meaning |
 |---|---|
 | **Tray agent** | The small headless service on each computer that does all the work: browses, indexes, copies, runs jobs, serves the web UI. One per machine. |
@@ -26,6 +28,7 @@
 | **Queue** | The line jobs wait in, one per physical disk, so two copies never fight over the same drive. |
 | **Entry** | One file a job handles, with its outcome. A copy of 5 000 files has 5 000 entries. |
 | **Undo step** | Everything one action did, reversible in one Ctrl+Z, even across machines. |
+| **Device** | A phone, tablet or e-reader plugged into one of your machines. Shows as a drive of that machine, one per storage. Never indexed; no undo, no recycle bin. |
 | **Index** | The tray agent's list of every file on its drives, so search answers while you type. |
 | **Walk** | Reading a whole drive to build or re-check the index. |
 | **Change feed** | How the tray agent hears about changes without walking: the NTFS journal, or a file watcher. |
