@@ -28,6 +28,7 @@ around; the [Call to Arms](Call-to-Arms) is a good place to join in.
 | **understand why** | [How a script runs](How-a-script-runs) |
 | **get free mountains** | [The Long Walk](The-Long-Walk) |
 | **meet forty machines** | [The Long Roll Call](The-Long-Roll-Call) |
+| **read nearly anything** | [The Long Read](The-Long-Read) |
 | **help us test** | [Call to Arms](Call-to-Arms): what we cannot test ourselves, and how to report |
 
 ## How this wiki is built
