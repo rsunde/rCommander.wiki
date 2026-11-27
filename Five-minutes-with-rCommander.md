@@ -6,7 +6,7 @@
 [Releases](https://github.com/rsunde/rCommander/releases/latest) into one folder and double-click the exe. It shows
 every step first, installs, and then helps you connect your other computers. It is new, so it is worth testing a bit,
 but it should work fine. Windows may say "Windows protected your PC" (the exe is not signed): **More info**, then
-**Run anyway**.
+**Run anyway**. If Smart App Control is on (Windows Security ▸ App & browser control), Windows blocks rCommander outright, with no **Run anyway**: it only lets signed programs through, and rCommander is not signed (a signing certificate costs more each year than rCommander ever will). Turning Smart App Control off is your call; on most Windows versions it cannot be turned back on without reinstalling Windows.
 
 **By hand:** download the zip, unzip it, and in that folder run:
 
